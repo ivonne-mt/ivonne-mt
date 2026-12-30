@@ -14,7 +14,7 @@
 
 ---
 
-## Sobre mí
+## 👩‍💻 Sobre mí
 
 Soy desarrolladora enfocada en **Inteligencia Artificial y Desarrollo de Software**, con formación en sistemas operativos y especialización en Inteligencia Artificial.
 
@@ -28,7 +28,7 @@ Anteriormente formé parte de **Cloudgenia**, donde desarrollé experiencia en s
 
 Me interesa construir tecnología funcional, escalable y orientada a resultados, entendiendo tanto la parte técnica como las necesidades del negocio.
 
-## Áreas de especialización
+## 🎯 Áreas de especialización
 
 <table>
 <tr>
@@ -84,7 +84,7 @@ Me interesa construir tecnología funcional, escalable y orientada a resultados,
 </tr>
 </table>
 
-## Proyectos destacados
+## 🚀 Proyectos destacados
 
 ### CRM Semillas Follas Novas
 
@@ -165,7 +165,7 @@ Diseño de procesos basados en modelos GPT para apoyar tareas de reclutamiento e
 
 ---
 
-## Tecnologías y herramientas
+## 🛠️ Tecnologías y herramientas
 
 <div align="center">
 
@@ -207,7 +207,7 @@ Diseño de procesos basados en modelos GPT para apoyar tareas de reclutamiento e
 
 ---
 
-## Formación académica
+## 🎓 Formación académica
 
 **Formación en Sistemas Operativos**
 
@@ -217,7 +217,7 @@ Interés profesional en el desarrollo de software, arquitectura de soluciones te
 
 ---
 
-## Actualmente
+## 🔭 Actualmente
 
 - Desarrollando soluciones de inteligencia artificial aplicadas a procesos empresariales.
 - Profundizando en arquitecturas Full Stack y desarrollo de aplicaciones.
